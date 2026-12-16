@@ -4,7 +4,7 @@
 
 A small FastAPI web service, packaged in a Docker container, tested automatically with GitHub Actions, and deployed to Render's free tier. Every push to `main` is tested, built and released with no manual steps. If a test fails, nothing is deployed.
 
-**Live demo:** [YOUR-LIVE-URL/health](YOUR-LIVE-URL/health)
+**Live demo:** [YOUR-LIVE-URL/health](https://cloud-project-1-a.onrender.com/health)
 
 > The app runs on a free tier and sleeps when idle, so the first request can take up to a minute.
 
@@ -20,7 +20,7 @@ Manual deployments are slow and error-prone, code that works on one machine can 
 
 ## Architecture
 
-![Architecture diagram](images/architecture.png)
+![Architecture diagram](images/Architecture.png)
 
 **Flow:** push code to GitHub, GitHub Actions runs the tests, Docker builds the image, a deploy hook tells Render to release, and a smoke test checks that the live app responds.
 
